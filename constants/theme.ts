@@ -8,6 +8,9 @@ import { Platform } from 'react-native';
 const tintColorLight = '#0a7ea4';
 const tintColorDark = '#fff';
 
+/** Botones con texto blanco: mismo tono en claro y oscuro (el tint oscuro es blanco y rompe el contraste). */
+export const CTA_BACKGROUND = '#0a7ea4';
+
 export const Colors = {
   light: {
     text: '#11181C',
